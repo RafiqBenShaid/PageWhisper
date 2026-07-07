@@ -1,0 +1,9 @@
+*.o
+*.obj
+*.exe
+pagewhisper
+pagewhisper.exe
+obj/
+*.csv
+.DS_Store
+__pycache__/
